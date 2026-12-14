@@ -3,7 +3,13 @@ local globals = require("globals")
 local function launch_tui(cmd)
 	return hl.dsp.exec_cmd(globals.terminal .. " -e " .. cmd)
 end
-
+hl.bind(
+	"SUPER + ALT + W",
+	hl.dsp.exec_cmd(
+		"ln -sf ~/dotfiles/wallpaper/images/$(ls ~/dotfiles/wallpaper/images/ | fuzzel --dmenu) ~/dotfiles/wallpaper/current || pkill swaybg \n"
+			.. globals.wallpaper
+	)
+)
 hl.bind("SUPER + W", hl.dsp.window.close(), { description = "close window" })
 hl.bind("SUPER + CTRL + W", hl.dsp.window.kill(), { description = "kill window" })
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd(globals.app_launcher), { description = "open app launcher" })
@@ -23,6 +29,8 @@ hl.bind(
 	{ description = "open sound control" }
 )
 hl.bind("SUPER + CTRL + L", hl.dsp.exec_cmd(globals.lock_screen), { description = "lock screen" })
+hl.bind("SUPER + CTRL + I", hl.dsp.exec_cmd("pkill hypridle || hypridle"), { description = "lock screen" })
+
 hl.bind("SUPER + SHIFT + F", hl.dsp.exec_cmd(globals.file_browser), { description = "open file browser" })
 hl.bind("SUPER + ALT + B", launch_tui("btop"), { description = "launch btop" })
 hl.bind("SUPER + ALT + F", launch_tui("yazi"), { description = "launch yazi" })

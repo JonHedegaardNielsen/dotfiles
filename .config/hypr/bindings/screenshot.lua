@@ -1,1 +1,1 @@
-hl.bind("SUPER + CTRL + S", hl.dsp.exec_cmd("hyprshot -m region"), { description = "screenshot region" })
+hl.bind("SUPER + CTRL + S", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'), { description = "screenshot region" })

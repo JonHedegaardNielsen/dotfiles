@@ -1,0 +1,65 @@
+# Mirrors ~/.config/ghostty/config
+
+# Theme: Kanagawa Wave (Ghostty built-in)
+[colors.primary]
+background = "#1f1f28"
+foreground = "#dcd7ba"
+
+[colors.cursor]
+text = "#1f1f28"
+cursor = "#dcd7ba"
+
+[colors.selection]
+text = "#1f1f28"
+background = "#dcd7ba"
+
+[colors.normal]
+black = "#090618"
+red = "#c34043"
+green = "#76946a"
+yellow = "#c0a36e"
+blue = "#7e9cd8"
+magenta = "#957fb8"
+cyan = "#6a9589"
+white = "#c8c093"
+
+[colors.bright]
+black = "#727169"
+red = "#e82424"
+green = "#98bb6c"
+yellow = "#e6c384"
+blue = "#7fb4ca"
+magenta = "#938aa9"
+cyan = "#7aa89f"
+white = "#dcd7ba"
+
+# Font
+[font]
+size = 18
+# Alacritty has no OpenType feature support, so Ghostty's "-calt" is not
+# reproduced here. Use the font's own box-drawing glyphs like Ghostty does.
+builtin_box_drawing = false
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+# Window
+[window]
+padding = { x = 14, y = 14 }
+
+# Cursor styling
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+unfocused_hollow = false
+
+# Slowdown mouse scrolling (Ghostty: 0.95; Alacritty only accepts integers)
+[scrolling]
+multiplier = 2
+
+# Keyboard bindings
+[keyboard]
+bindings = [
+  { key = "Insert", mods = "Shift", action = "Paste" },
+  { key = "Insert", mods = "Control", action = "Copy" },
+]

@@ -12,3 +12,4 @@ hl.layer_rule({ match = { namespace = "rofi" }, no_anim = true }) -- emoji picke
 
 hl.workspace_rule({ workspace = "5", layout = "scrolling" })
 hl.workspace_rule({ workspace = "6", layout = "scrolling" })
+hl.workspace_rule({ workspace = "7", layout = "scrolling" })
